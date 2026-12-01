@@ -34,7 +34,7 @@ jobs:
           node-version: 24
       - name: Validate the selected environment and prepare ephemeral Edge secrets
         run: node scripts/check-cloud.mjs --write-secrets
-      - uses: supabase/setup-cli@v1
+      - uses: supabase/setup-cli@v3
         with:
           version: 2.122.0
       - name: Link the selected project and apply pending migrations (no reset or seed)

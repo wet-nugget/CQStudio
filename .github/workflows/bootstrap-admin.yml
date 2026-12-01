@@ -33,7 +33,7 @@ jobs:
       - run: npm run launch:check
       - name: Confirm both websites and backend are reachable before sending an invite
         run: npm run launch:live
-      - uses: supabase/setup-cli@v1
+      - uses: supabase/setup-cli@v3
         with:
           version: 2.122.0
       - name: Temporarily enable the one-time bootstrap secret
